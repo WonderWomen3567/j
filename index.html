@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <title>
+            introduction to html dom
+        </title>
+        <style>
+        .alert{
+            color: bisque;
+            background-color: black;
+            padding: 5px;
+        }
+    </style>
+    </head>
+<body>
+    <header>
+        <h1 id="heading"></h1>
+        <p> 99 nights in the forest</p>
+    </header>
+    <h3> Lets reach day 99! not 68 my highest!</h3>
+    <script>
+        let div = document.createElement('div');
+        div.id = "paragraph"
+        div.className = "alert";
+        div.innerHTML = "<p>(dream)You reached day 100 in 79:26:51 minutes! </p>";
+        document.body.append(div);
+        let heading = document.getElementById('heading');
+        heading.innerHTML = '&#128511';
+        document.querySelector('header p').innerHTML = "<strong>Good job</strong>"
+    </script>
+
+</body>
+</html>+
